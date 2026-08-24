@@ -4,7 +4,7 @@ Building AI-powered platforms — workforce systems, trading intelligence, and m
 
 I design end-to-end products where **AI, automation, and clean software architecture** meet real business workflows: hiring, trading, and peer-to-peer services.
 
-> **Focus:** TypeScript • Python • React • AI Agents • Automation • Supabase/Firebase • Trading Systems
+> **Focus: **Practical AI systems & automation** — TypeScript • React • Python • AI agents • Supabase/Firebase • Cloudflare
 
 ---
 
