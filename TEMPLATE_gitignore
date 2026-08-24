@@ -1,0 +1,48 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+.output/
+.vinxi/
+.tanstack/
+.nitro/
+.wrangler/
+.cache/
+.local/
+coverage/
+.turbo/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Env — never commit secrets
+.env
+.env.*
+!.env.example
+!.env.example.*
+.dev.vars
+!.dev.vars.example
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.zip
+*.tar.gz
+extracted/
+attached_assets/
+test-email.json
+
+# Logs
+*.log
+logs/
