@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/conquestaisiri1/conquestaisiri1/main/assets/voed-mark.webp" alt="VOED geometric mark" width="96">
+  <img src="https://raw.githubusercontent.com/conquestaisiri1/.github/main/assets/voed-mark.webp" alt="VOED geometric mark" width="96">
 </p>
 
 <h1 align="center">Conquest Aisiri</h1>
