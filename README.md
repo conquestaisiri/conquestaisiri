@@ -1,71 +1,33 @@
-# Conquest Aisiri
+<p align="center">
+  <img src="https://raw.githubusercontent.com/conquestaisiri1/conquestaisiri1/main/assets/voed-mark.webp" alt="VOED geometric mark" width="96">
+</p>
 
-Building AI-powered platforms — workforce systems, trading intelligence, and marketplaces.
+<h1 align="center">Conquest Aisiri</h1>
+<p align="center"><strong>Building VOED — Virtual Operating Ecosystem &amp; Distribution</strong></p>
 
-I design end-to-end products where **AI, automation, and clean software architecture** meet real business workflows: hiring, trading, and peer-to-peer services.
+I build practical digital products and operating systems across software, AI, automation, and technology.
 
-> **Focus: **Practical AI systems & automation** — TypeScript • React • Python • AI agents • Supabase/Firebase • Cloudflare
+## Selected work
 
----
+- **[SwiftJob Systems](https://github.com/conquestaisiri/swiftjob-systems)** — workforce platform with careers, candidate, referral, and admin workflows.
+- **[Pacifica-AI](https://github.com/conquestaisiri/Pacifica-AI)** — real-time trading terminal with market data, a widget grid, and AI summaries.
+- **[Sales Objection Handler](https://github.com/conquestaisiri/calls-experts-objection-handler)** — searchable insurance objection scripts and responses.
+- **[Sagax AI](https://github.com/conquestaisiri/Sagax-AI)** — Windows AI assistant downloads and guides.
 
-## What I build
+## VOED
 
-| Area | What it looks like in practice |
-|------|-------------------------------|
-| **Workforce Platforms** | Careers portals with 14+ jobs, resume upload (R2), admin pipelines, email automation |
-| **Trading Intelligence** | AI deliberation engines, market regime detection, paper-trading on CCXT exchanges |
-| **Marketplaces** | Escrow task marketplaces (HelpChain), smart marketplaces (Boujet), Supabase-backed commerce |
+VOED is my technology ecosystem for building functional products and bringing products, communities, and opportunities together.
 
-**How I work:** OpenAPI → Orval → Zod → React Query for type safety, pnpm monorepos, Drizzle + PostgreSQL, Cloudflare Workers + R2, clean architecture (domain → application → infrastructure).
+- **Virtual:** digital technology, AI, and Web3.
+- **Operating:** useful systems that work in practice.
+- **Ecosystem:** connected products, communities, and opportunities.
+- **Distribution:** getting useful information and solutions to people.
 
----
+## Tools and technologies
 
-## Selected projects
-
-### Showcase
-- **[swiftjob-systems](https://github.com/conquestaisiri/swiftjob-systems)** — Global workforce platform. Monorepo (api-server + React 19 frontend + Workers). 14 jobs, resume R2 uploads, admin dashboard, Resend emails, JWT. TypeScript pnpm Drizzle R2
-- **[Pacifica-AI](https://github.com/conquestaisiri/Pacifica-AI)** — Real-time trading terminal. Widget grid, chart/orderbook/watchlist/AI summary, Pacifica market data. TypeScript React Vite
-- **[HelpChain](https://github.com/conquestaisiri/HelpChain)** — Peer-to-peer task marketplace for Nigeria. Wouter + Zustand, Supabase + Firebase, Paystack escrow, mobile-first. TypeScript React Supabase
-
-### Supporting
-- **[AI-TRADING-BOT](https://github.com/conquestaisiri/AI-TRADING-BOT)** — NeuralTrader: hybrid TS/Python, OKX live data, SSE bot logs, 7-stage Binance Futures Testnet pipeline
-- **[Ai-Trading-bot-heishim2003](https://github.com/conquestaisiri/Ai-Trading-bot-heishim2003)** — NexusTrade: 3s scan loop, 6-hypothesis deliberation, 7-pod council, reflection & playbook learning (fork of heishim2003)
-
-### Experiments
-- **[calls-experts-objection-handler](https://github.com/conquestaisiri/calls-experts-objection-handler)** — Sales objection script assistant (acknowledge → check → ask → reengage)
-- **[crypto-companion-bot](https://github.com/conquestaisiri/crypto-companion-bot)** — Crypto companion + Binance Futures breakout bot (private)
-- **[boujet-your-smart-marketplace](https://github.com/conquestaisiri/boujet-your-smart-marketplace)** — TanStack Start marketplace with Supabase (private)
-
-> Status is honest: **Active** = maintained, **Prototype/WIP** = in development, **Experiment** = exploration.
-
----
-
-## Tech
-
-**Languages:** TypeScript (strict), Python, JavaScript, SQL  
-**Frontend:** React 19, Vite, Tailwind 4, shadcn/Radix, TanStack Query/Router, Wouter, Zustand  
-**Backend:** Node.js/Express 5, FastAPI, Drizzle ORM, PostgreSQL (Neon/Supabase), Supabase Edge Functions  
-**Infra:** Cloudflare Workers + R2, pnpm workspaces, GitHub Actions, Docker  
-**AI/Trading:** OpenAI-compatible APIs, deliberation councils, CCXT (100+ exchanges), pandas, SSE
-
----
-
-## Current focus
-
-- Tightening **HelpChain** into a single canonical repo (removing 2 duplicates) and hardening escrow/Paystack flows
-- Making **swiftjob-systems** the portfolio anchor — removing bloat (\extracted/\), adding license & topics
-- Paper-trading observability: fees/slippage/delta capture before any live execution
-
----
+TypeScript, React, Python, PostgreSQL, Supabase, Cloudflare Workers and R2, and AI agent systems.
 
 ## Contact
 
 - GitHub: [@conquestaisiri](https://github.com/conquestaisiri)
 - Email: conquestaisiri@gmail.com
-- Location: Nigeria — open to remote
-
-If a project page doesn't answer your question, open an issue in that repo — I review them.
-
----
-
-<p><sub>Profile README — maintained as part of a portfolio hygiene pass (Aug 2026). Every project lists its real stack, status, and limitations.</sub></p>
